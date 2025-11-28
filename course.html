@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with= device-width, inital-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <title>university website design</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+       <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/logo.png" ></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+       </section>
+
+       <!------------ Course -------->
+        
+        <section class="Course">
+            <h1>Courses We Offer</h1>
+            <p>Explore our diverse range of programs designed to equip you with the knowledge and <br>
+                skills necessary for success in today's competitive global landscape. Whether you are <br> 
+                starting your academic journey or seeking advanced specialization, we have the right <br>path for you.</p>
+            <div class="row">
+                <div class="course-col">
+                    <h3>Intermediate</h3>
+                    <p>Begin your foundational learning with our comprehensive intermediate courses. 
+                        These programs are structured to provide strong core competencies and prepare 
+                        students for higher-level academic pursuits.</p>
+                </div>
+                <div class="course-col">
+                    <h3>Degree</h3>
+                    <p>Our Bachelor's degree programs offer in-depth study in various disciplines, 
+                        fostering critical thinking, practical application, and research skills essential 
+                        for a successful professional career.</p>
+                </div>
+                <div class="course-col">
+                    <h3>Post Graduation</h3>
+                    <p>Advance your expertise with our specialized Master's and Doctoral programs.
+                         Focus on advanced theory, research, and professional practice to become a 
+                         leader in your chosen field.</p>
+                </div>
+            </div>
+       </section>
+
+        <!--Facilities-->
+
+       <section class="facilities">
+            <h1>Our Facilities</h1>
+            <p>We are committed to providing an optimal learning environment through state-of-the-art <br> 
+                infrastructure. Our campus features modern academic buildings, advanced labs, and comfortable <br>
+                communal spaces designed to support student life and learning.</p>
+            <div class="row">
+                <div class="facilities-col">
+                    <img src="eduford_img/library.png" alt="">
+                    <h3>World Class library</h3>
+                    <p>Access an extensive collection of both physical and digital resources, including 
+                        scholarly journals, databases, and rare manuscripts. Our library serves as a quiet 
+                        hub for research, study, and collaborative learning, open seven days a week..</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="eduford_img/3.jpg" alt="">
+                    <h3>Largest Play Ground</h3>
+                    <p>Promote physical well-being and team spirit on our expansive, multi-purpose playground.
+                         It features dedicated courts and fields for various sports, offering ample space for 
+                         athletic training, inter-campus competitions, and recreational activities.</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="eduford_img/5.jpg" alt="">
+                    <h3>Tasty and Healthy Food</h3>
+                    <p>Enjoy freshly prepared meals in our cafeteria that prioritize nutrition and taste. 
+                        We offer diverse menu options, catering to various dietary needs and preferences, 
+                        ensuring students and staff are energized for their day..</p>
+                </div>
+            </div>
+       </section>
+        
+        <!------- Footer---------->
+
+        <section class="footer">
+            <h4>Our Courses</h4>
+            <p>Nebiyu Yonas | nebiyuyonash@gmail.com | ugr/188563/16</p>
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+            <p>Made with <i class="fa-regular fa-heart"></i> by Easy Tutorial</p>
+        </section>
+        <script>
+            var navLinks=document.getElementById("navLinks");
+            function showMenu(){
+                navLinks.style.right="0";
+            }
+            function hideMenu(){
+                navLinks.style.right="-200px";
+            }
+       </script>
+    </body>
+</html>

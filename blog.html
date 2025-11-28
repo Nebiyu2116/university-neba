@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with= device-width, inital-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <title>university website design</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+       <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/logo.png" ></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certificate & Online Programs For 2021</h1>
+       </section>
+
+       <!------- Blog page content ---------->
+
+       <section class="blog-content">
+            <div class="row">
+                <div class="blog-left">
+                    <img src="eduford_img/certificate.jpg" >
+                    <h2>Our Certificate & Online Programs For 2026</h2>
+                    <p>Unlock your potential with our flexible Certificate & Online Programs for 2026. 
+                        Designed for working professionals and busy students, these specialized courses 
+                        offer in-demand skills and recognized certifications in high-growth fields. 
+                        You'll gain practical expertise through cutting-edge digital platforms, allowing 
+                        you to learn on your own schedule and immediately apply new knowledge to advance 
+                        your career.</p>
+                        <br>
+                        <p>Our Professional Certificate Programs offer intensive, focused training in 
+                            specialized areas like data analytics, digital marketing, and project management. 
+                            These short-term courses are designed to quickly equip you with job-ready skills 
+                            and a valuable credential, making them ideal for career changers or those seeking 
+                            rapid upskilling.</p>
+                        <br>
+                        <p>Experience true flexibility with our fully online learning model. Access all lectures, 
+                            resources, and assessments from anywhere in the world, on your own schedule. Our 
+                            dynamic virtual campus ensures you remain connected to faculty and peers, 
+                            providing a rich, interactive education without the constraints of a traditional classroom.</p>
+                        <br>
+                        <p>For 2026, we've expanded our course catalog to offer over 50 new certificate options, 
+                            focusing on accessibility and value. These programs are structured with affordable 
+                            fee models and are built to provide the highest return on investment by linking 
+                            course content directly to current industry needs and employer expectations.</p>
+                        <br>
+                        <p>Earn a credential that is recognized and respected globally. Our certificate 
+                            programs are meticulously accredited, ensuring the quality and validity of your 
+                            achievement across international borders. This commitment to excellence guarantees 
+                            that your qualification will serve as a powerful asset in any global job market.</p>
+
+                        <div class="comment-box">
+                            <h3>Leave a comment</h3>
+                            <form  class="comment-form">
+                                <input type="text" placeholder="Enter Name">
+                                <input type="email" placeholder="Enter Email">
+                                <textarea rows="5" placeholder="Your comment"></textarea>
+                                <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                            </form>
+                        </div>
+                </div>   
+                <div class="blog-right">
+                    <h3>Post Categories</h3>
+                        <div>
+                            <span>Business Analytics</span>
+                            <span>21</span>
+                        </div>
+                        <div>
+                            <span>Data Science</span>
+                            <span>28</span>
+                        </div>
+                        <div>
+                            <span>Machine Learning</span>
+                            <span>15</span>
+                        </div>
+                        <div>
+                            <span>Computer Science</span>
+                            <span>34</span>
+                        </div>
+                        <div>
+                            <span>AutoCAD</span>
+                            <span>42</span>
+                        </div>
+                        <div>
+                            <span>Commerce</span>
+                            <span>30</span>
+                        </div>
+                        <div>
+                            <span>Journalism</span>
+                            <span>30</span>
+                        </div>
+                    <img src="">
+                </div>
+            </div>
+       </section>
+
+        
+        <!------- Footer---------->
+
+        <section class="footer">
+            <h4>Our Courses</h4>
+            <p>Nebiyu Yonas | nebiyuyonash@gmail.com | ugr/188563/16</p>
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+            <p>Made with <i class="fa-regular fa-heart"></i> by Easy Tutorial</p>
+        </section>
+        <script>
+            var navLinks=document.getElementById("navLinks");
+            function showMenu(){
+                navLinks.style.right="0";
+            }
+            function hideMenu(){
+                navLinks.style.right="-200px";
+            }
+       </script>
+    </body>
+</html>
